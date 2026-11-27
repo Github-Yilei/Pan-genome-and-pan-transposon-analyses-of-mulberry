@@ -95,21 +95,23 @@ with open("opt_DeepTE.fasta", 'r') as lines:
             elif new_line_spl[1] == "DNA/PIF-Harbinger__unknown":
                 print(new_line_spl[0]  + "#" + "TIR/PIF-Harbinger")
             elif new_line_spl[1] == "MITE/DTA__unknown":
-                print(new_line_spl[0]  + "#" +  "TIR/hAT")
+                print(new_line_spl[0]  + "#" + "TIR/hAT")
             elif new_line_spl[1] == "MITE/DTC__unknown":
-                print(new_line_spl[0]  + "#" +  "TIR/CACTA")
+                print(new_line_spl[0]  + "#" + "TIR/CACTA")
             elif new_line_spl[1] == "MITE/DTH__unknown":
-                print(new_line_spl[0]  + "#" +  "TIR/PIF-Harbinger")
+                print(new_line_spl[0]  + "#" + "TIR/PIF-Harbinger")
             elif new_line_spl[1] == "MITE/DTM__unknown":
-                print(new_line_spl[0]  + "#" +  "TIR/Mutator")
+                print(new_line_spl[0]  + "#" + "TIR/Mutator")
             elif new_line_spl[1] == "RC/Helitron__unknown":
-                print(new_line_spl[0]  + "#" +  "Helitron/helitron")
+                print(new_line_spl[0]  + "#" + "Helitron/helitron")
             ## Unknown
             elif new_line_spl[1] == "unknown__unknown":
-                print(new_line_spl[0]  + "#" +  "Unknown")
+                print(new_line_spl[0]  + "#" + "Unknown")
 
 
         else:
             print(line)
 
 #grep '>' panEDTA.TElib.Fixedid3ed.fa | sed 's#.*\###' | sort | uniq
+#grep print DeepTE2Fixid.py | sed 's#.*+ "##' | sed 's#")##' > count_TE.idx
+
